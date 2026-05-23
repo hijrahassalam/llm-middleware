@@ -1,0 +1,32 @@
+{
+  "name": "llm-middleware",
+  "version": "1.0.0",
+  "description": "Composable middleware pipeline for LLM calls. Logging, cost tracking, retry, rate limiting. Zero deps.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./middleware": "./src/middleware/index.js"
+  },
+  "bin": {
+    "llm-mw": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "keywords": [
+    "llm",
+    "middleware",
+    "pipeline",
+    "cost-tracking",
+    "xiaomi",
+    "zero-dependencies"
+  ],
+  "author": "hijrahassalam",
+  "license": "MIT",
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ]
+}
